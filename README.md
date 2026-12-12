@@ -46,11 +46,23 @@ mridicombcdunet masks \
 mridicombcdunet model-summary --size 224 --width 32 --problem-type Classification --classes 2
 ```
 
-## Associated Publication
+## Citation & Associated Publication
 
-This toolkit was used in the following peer-reviewed study:
+This toolkit was used in the following peer-reviewed study. If you use this repository in your research, please cite:
 
-- **Classification of glioma grade and Ki-67 level prediction in MRI data: A SHAP-driven interpretation**, *Computerized Medical Imaging and Graphics* (2025) — [ScienceDirect Article](https://www.sciencedirect.com/science/article/pii/S0895611125000874)
+> Bhuiyan, E. H., Khan, M. M., **Hossain, S. A.**, Rahman, R., Luo, Q., Hossain, M. F., Wang, K., Sumon, M. S. I., Khalid, S., Karaman, M., Zhang, J., Chowdhury, M. E. H., Zhu, W., & Zhou, X. J. (2025). Classification of glioma grade and Ki-67 level prediction in MRI data: A SHAP-driven interpretation. *Computerized Medical Imaging and Graphics*, 124, 102578. https://doi.org/10.1016/j.compmedimag.2025.102578 ([ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0895611125000874))
+
+```bibtex
+@article{bhuiyan2025glioma,
+  author  = {Bhuiyan, E. H. and Khan, M. M. and Hossain, S. A. and Rahman, R. and Luo, Q. and Hossain, M. F. and Wang, K. and Sumon, M. S. I. and Khalid, S. and Karaman, M. and Zhang, J. and Chowdhury, M. E. H. and Zhu, W. and Zhou, X. J.},
+  title   = {Classification of glioma grade and Ki-67 level prediction in MRI data: A SHAP-driven interpretation},
+  journal = {Computerized Medical Imaging and Graphics},
+  year    = {2025},
+  volume  = {124},
+  pages   = {102578},
+  doi     = {10.1016/j.compmedimag.2025.102578}
+}
+```
 
 ## License
 
