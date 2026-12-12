@@ -46,6 +46,12 @@ mridicombcdunet masks \
 mridicombcdunet model-summary --size 224 --width 32 --problem-type Classification --classes 2
 ```
 
+## Associated Publication
+
+This toolkit was used in the following peer-reviewed study:
+
+- **Classification of glioma grade and Ki-67 level prediction in MRI data: A SHAP-driven interpretation**, *Computerized Medical Imaging and Graphics* (2025) — [ScienceDirect Article](https://www.sciencedirect.com/science/article/pii/S0895611125000874)
+
 ## License
 
 MIT License — free to use, modify, and redistribute. See [LICENSE](LICENSE).
